@@ -1,0 +1,13 @@
+name: BSkrzynia
+version: '1.0.0'
+main: pl.bskrzynia.BSkrzyniaPlugin
+api-version: '1.21'
+description: Animowane skrzynki z edytowalnymi dropami
+commands:
+  bskrzynia:
+    description: Zarządzanie animowanymi skrzynkami
+    usage: /bskrzynia
+permissions:
+  bskrzynia.admin:
+    description: Dostęp do komendy /bskrzynia
+    default: op
